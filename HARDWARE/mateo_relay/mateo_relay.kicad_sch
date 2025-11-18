@@ -6669,10 +6669,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4441a4e6-470b-44ab-93c4-d472f295c88a")
 		(property "Reference" "R12"
-			(at 214.249 120.3198 0)
+			(at 213.36 120.396 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6681,7 +6680,7 @@
 			)
 		)
 		(property "Value" "510"
-			(at 214.249 122.8598 0)
+			(at 213.106 122.682 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6762,7 +6761,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged2Bar_Pad1.0x1.5mm"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 82.1182 116.6876 0)
 			(effects
 				(font
